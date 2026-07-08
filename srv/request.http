@@ -1,0 +1,14 @@
+### Get Service Metadata
+GET http://localhost:46507/odata/v4/catalog/$metadata
+
+###
+
+### Get All Books
+GET http://localhost:46507/odata/v4/catalog/Books
+Accept: application/json
+
+###
+
+### Get Book with ID 1
+GET http://localhost:46507/odata/v4/catalog/Books(1)
+Accept: application/json
